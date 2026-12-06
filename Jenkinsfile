@@ -5,7 +5,6 @@ pipeline {
         githubPush()
     }
 
-
     stages {
         stage('Run Python Code') {
             steps {
